@@ -2,7 +2,7 @@ module github.com/bgpat/terraform-provider-shellescape
 
 go 1.25.8
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	al.essio.dev/pkg/shellescape v1.6.1
